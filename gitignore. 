@@ -1,0 +1,31 @@
+cat > .gitignore << 'EOF'
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+
+# Build / output
+build/
+dist/
+*.egg-info/
+output/
+*.exe
+*.dll
+
+# Design sources (optional – remove if you want them tracked)
+*.psd
+*.ai
+*.xcf
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
